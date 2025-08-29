@@ -6,7 +6,7 @@ Here we can put the phrases we want to be cracked, in this case we know it is Pe
 
 We then run rsmangler against pippin.small.txt, with -x 12 being a max of 12 characters and -m 9 being a minimum of 9 characters with -p adding more combinations
 
-**hydra -l peregrin.took -P pippin.mangled.txt ssh:\\10.0.5.21**
+**hydra -l peregrin.took -P pippin.mangled.txt ssh:\\\10.0.5.21**
 
 Hydra is the tool we use to run the mangled passwords against the website ip which is in the ssh block, and the username which is peregrin.took
 
