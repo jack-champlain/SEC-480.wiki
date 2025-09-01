@@ -18,7 +18,7 @@ We then take the ssh password and ssh into 10.0.5.21 using the password and the 
 
 <img width="533" height="32" alt="{049F4D3F-107C-446A-B0FA-0943C1A96B7E}" src="https://github.com/user-attachments/assets/6f295d63-1720-4a7d-83aa-0095ad47c99a" />
 
-we then take the ssh hash for each user and copy it into a file. I used rockyou which is found under /usr/share/wordlists/rockyou.txt and grep all the passwords in there that contain the username of the user, in this case i used galadriel.
+we then take the ssh hash for each user and copy it into a file. I then used rockyou which is found under /usr/share/wordlists/rockyou.txt and grep all the passwords in there that contain the username of the user, in this case i used galadriel.
 
 <img width="437" height="19" alt="{FAEAE5B3-9D75-4BE5-974F-0C0EDB21F361}" src="https://github.com/user-attachments/assets/f09bb8f0-0db6-4e4e-8b0a-ee87bb8a6cca" />
 
