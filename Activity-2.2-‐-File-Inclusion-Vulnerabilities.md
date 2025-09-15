@@ -18,3 +18,8 @@
 
 * Open up a python webserver
 
+<img width="728" height="221" alt="image" src="https://github.com/user-attachments/assets/774cb0ec-0847-404d-aed8-2b67316a6a4b" />
+
+* created rfi.html and copied our php.ini to our Sec folder
+
+
