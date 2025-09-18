@@ -22,4 +22,15 @@
 
 * created rfi.html and copied our php.ini to our Sec folder
 
+<img width="859" height="370" alt="image" src="https://github.com/user-attachments/assets/11155496-5029-4a9f-9cf0-b1af139925c2" />
+
+* Created a php server
+
+<img width="1439" height="582" alt="image" src="https://github.com/user-attachments/assets/a374824f-c150-487f-9fea-e8e0f1bd5bbd" />
+
+* Connected to the webpage
+
+<img width="1492" height="879" alt="image" src="https://github.com/user-attachments/assets/8edddd68-3bbb-4c41-b581-40730a6247d6" />
+
+* create this, and then navigate to it in the search bar
 
